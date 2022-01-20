@@ -1,1 +1,1 @@
-asdwasd
+To access the textbook, navigate to your [Student Dashboard](https://champlain.instructure.com/)
