@@ -1,6 +1,6 @@
 # Brandon's Tech Journal
 ## Course Journal
-* [[SYS-140-51]]
+* [[How to Access the Textbook]]
 
 ***
 
