@@ -8,4 +8,5 @@
 
 **Questions**
 
-**Other than the way in which we are using it for this class, give an example of how the ability to remotely access a computer in this way may be useful. Explain.** -  
+**Other than the way in which we are using it for this class, give an example of how the ability to remotely access a computer in this way may be useful. Explain.** - I have had to use remote viewing once before with a tech support company to diagnose problems with my computer at the time. One of the uses is technical support in which remote access would be needed if it would make troubleshooting a problem easier. 
+
