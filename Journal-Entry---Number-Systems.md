@@ -12,11 +12,11 @@ Binary digits can be one of two values, 0 or 1. For the example given, how do we
 
 Word - unit of data with a defined bit lengh that a CPU can process at one go. in a 32 bit word, numbers on the far left are the most significant, while numbers on the right are the least significant. 
 
-Unsigned encoding - every number between 0 and 2^32-1 has a unique coding. Each number in this range will map to a unique bit pattern. 0 to 2^w-1
+Unsigned encoding - every number between 0 and 2^32-1 has a unique coding. Each number in this range will map to a unique bit pattern??? 0 to 2^w-1
 
 Two's complement encoding for signed numbers. To represent negative values, computers use two's complement encoding. Most significant bit has a negative weight so all neg numbers will have 1 in the most significant bit which is also known as the sign bit. When the sign bit is 1 the value is negative and when it is 0 the value is positive. 
 
-In regards to this article, I am in need of a good amount of help understanding how to get these equation.
+In regards to this article, I am in need of a good amount of help understanding how to get these equations.
 
 [[YouTube Video]](https://www.youtube.com/watch?v=LpuPe81bc2w) - on or off = 1 or 0. 
 There are 10 symbols that are used for numbers 1-9. 
@@ -36,7 +36,7 @@ Base 16 (hexadecimal) numbers using 10 digits and 6 characters 0-9,a,b,c,d,e,f,
 
 Zero is a place holding value. 
 
-When all symbols are used, add another digit to the left and make the right digit 0. 
+ 
 
-How to read numbers? If we can I would like to sit down in class, schedule a time to try it one on one.
+How to read numbers??? If we can I would like to sit down in class, schedule a time to try it one on one.
 
