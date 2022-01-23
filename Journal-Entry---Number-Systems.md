@@ -27,3 +27,16 @@ At 1:27 in the video he shows a number sequence, basically to get the number you
 Base 10 is most common, 9 and 12 are superior for every day math. By using a base system higher than 10 letters are used as the numbers that are higher than 9 - Alphanumeric. Base 32 - numbers 1-9 and all uppercase letters, base 62 is numbers 1-9 and all uppercase letters, then lowercase numbers after uppercase Z. 
 
 [[Numbers Systems Decimal, Binary, Octal, and Hexadecimal]](https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28) - 
+
+Base or Radix is the number of different digits or combination of digits and letters that a system of counting uses to represent numbers. 
+Base 10 (decimal) numbers using 10 digist 0-9
+Base 2 (binary) numbers using 2 digits 0-1
+Base 8 (octal) numbers using 8 digits 0-7
+Base 16 (hexadecimal) numbers using 10 digits and 6 characters 0-9,a,b,c,d,e,f,
+
+Zero is a place holding value. 
+
+When all symbols are used, add another digit to the left and make the right digit 0. 
+
+How to read numbers? If we can I would like to sit down in class, schedule a time to try it one on one.
+
