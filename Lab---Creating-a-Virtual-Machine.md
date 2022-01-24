@@ -1,0 +1,1 @@
+I don't have a whole lot to say for this lab, pretty straight forward. I am sure I am using the correct workstation name, and everything logged in just fine with no problems. 
