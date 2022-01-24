@@ -3,6 +3,7 @@
 * [[How to Access the Textbook]]
 * [[Lab - Remote Access]]
 * [[Journal Entry - Number Systems]]
+* [[Lab - Creating a Virtual Machine]]
 ***
 
 
