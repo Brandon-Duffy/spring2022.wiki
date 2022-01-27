@@ -1,0 +1,3 @@
+This lab was a great learning tool to understand how data is represented. I learned that all files show all data used to make up the file, how it is stored, and how an operating system stores files. I knew you could hide messages in coding, but i did not know you could see which software created a picture. It was interesting for me to see that a simple .txt file is vastly different than a pdf/docx, where the pdf and docx show a very long list of binary/hexadecimal, while the .txt allows you to see the word written itself and shows you the binary coding for it allowing you to click on each letter. 
+
+The lab showed a quick answer to the limits of low and high numbers for 8 bit integers, 255 high and -128 low. 
