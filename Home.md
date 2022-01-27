@@ -4,6 +4,7 @@
 * [[Lab - Remote Access]]
 * [[Journal Entry - Number Systems]]
 * [[Lab - Creating a Virtual Machine]]
+* [[Lab - Data Types and Representation]]
 ***
 
 
