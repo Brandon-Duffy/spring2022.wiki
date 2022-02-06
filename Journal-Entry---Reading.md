@@ -1,0 +1,5 @@
+Week 3 Readings. 
+
+Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem? I have had this problem multiple times. The main cause of high disk and memory usage was due to harder to operate video games, exporting files, transferring files to another destination, etc. I believe my main cause was due to hardware limitations. This could also be because of the need to update drivers. 
+
+Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision? My main use of USB flash drives was for quick and easy external storage. USB drives nowadays have a very high storage capacity for a relatively cheap price point. I have also used it to reinstall Windows, which i found the easiest way to do so compared to a disk, which most computers don't come with as technology improves. I do believe making hard drives from flash memory is better than spinning disks. 
