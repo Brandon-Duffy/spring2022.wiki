@@ -1,0 +1,1 @@
+This lab was straight forward in the sense that i understood most of it. The part i struggled on the most was number 6, i got the correct outcome i believe but im not sure it was from using the correct steps. The lab was a good informational piece of the basics of a CPU. 
