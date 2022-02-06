@@ -7,6 +7,7 @@
 * [[Lab - Data Types and Representation]]
 * [[Reading Journal - Processors]]
 * [[Lab - CPUs]]
+* [[Journal Entry - Reading]]
 ***
 
 
