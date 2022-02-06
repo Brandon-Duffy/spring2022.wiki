@@ -6,6 +6,7 @@
 * [[Lab - Creating a Virtual Machine]]
 * [[Lab - Data Types and Representation]]
 * [[Reading Journal - Processors]]
+* [[Lab - CPUs]]
 ***
 
 
