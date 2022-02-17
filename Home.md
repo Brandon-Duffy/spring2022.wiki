@@ -8,6 +8,7 @@
 * [[Reading Journal - Processors]]
 * [[Lab - CPUs]]
 * [[Journal Entry - Reading]]
+* [[Reading Journal - Computer Design and Troubleshooting]]
 ***
 
 
