@@ -11,6 +11,7 @@
 * [[Reading Journal - Computer Design and Troubleshooting]]
 * [[Lab Journal - Storage]]
 * [[Lab Journal - Partitions]]
+* [[Lab Journal - Hardware Compatibility]] 
 ***
 
 
