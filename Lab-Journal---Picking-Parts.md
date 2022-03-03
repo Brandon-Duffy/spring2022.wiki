@@ -1,0 +1,1 @@
+This lab was pretty straight forward in terms of picking compatible parts for your own builds, and trying to recreate builds. I may have messed up on the RAID section, I think mainly RAID 1, where my price was lower than RAID 0 and the rest. Other than that, it was a good lab to get the mind thinking on hardware compatibility and pricing. 
