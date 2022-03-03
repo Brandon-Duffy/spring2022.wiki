@@ -12,6 +12,7 @@
 * [[Lab Journal - Storage]]
 * [[Lab Journal - Partitions]]
 * [[Lab Journal - Hardware Compatibility]] 
+* [[Lab Journal - Picking Parts]]
 ***
 
 
