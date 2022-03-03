@@ -13,6 +13,7 @@
 * [[Lab Journal - Partitions]]
 * [[Lab Journal - Hardware Compatibility]] 
 * [[Lab Journal - Picking Parts]]
+* [[Lab Journal - System Administration Tools #1]]
 ***
 
 
