@@ -14,6 +14,9 @@
 * [[Lab Journal - Hardware Compatibility]] 
 * [[Lab Journal - Picking Parts]]
 * [[Lab Journal - System Administration Tools #1]]
+* [[Lab Journal - Creating a Linux VM]]
+* [[Lab Journal - System Admin Event Viewer]]
+
 ***
 
 
