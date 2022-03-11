@@ -1,0 +1,1 @@
+I had to do this lab on my laptop as i had no authority to install any program on the student VM. The lab, however, was straight forward and easy to understand on how to create a Linux VM, and everything worked fine for me. 
