@@ -1,0 +1,1 @@
+I think event viewer could be a useful asset for someone at a desk job, obviously, that when they start their computer for the day it boots up and opens applications they have selected to open on startup. I feel like that's the best use of event viewer. 
